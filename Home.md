@@ -2,6 +2,8 @@ Welcome to the AutoDrive wiki!
 
 [English Tutorial here](https://github.com/Stephan-S/AutoDrive/wiki/English-Tutorial)
 
+[Deutsche Anleitung hier](https://github.com/Stephan-S/AutoDrive/wiki/Deutsche-Anleitung)
+
 First of all there are currently three seperate modes implemented.  
 
 1. Simple "Drive-to-Location" and stop there.  
